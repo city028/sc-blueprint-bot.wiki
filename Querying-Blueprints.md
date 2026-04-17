@@ -1,0 +1,194 @@
+# Querying Blueprints
+
+There are two ways to search the blueprint database — the **query channel** for free-text searches, and **slash commands** for structured browsing. Both return Discord embeds and PDF attachments.
+
+---
+
+## Query Channel
+
+Type your search directly into the query channel (configured by a server admin). No slash commands needed — just type and send.
+
+### Search by item name
+
+Type any part of an item name:
+
+```
+S-38 Pistol
+```
+```
+Geist Armor
+```
+
+A single match returns a full blueprint card embed with the complete parts list, fabrication time, base statistics, and a PDF attachment. Multiple matches return a compact table listing all results.
+
+### Search by category
+
+Type a category name on its own:
+
+```
+Armor
+```
+```
+Weapons
+```
+
+Returns all blueprints in that category as a compact table PDF.
+
+### Search by material
+
+Type a material name:
+
+```
+Titanite
+```
+```
+Copper
+```
+
+Returns all blueprints that use that material, with quantities, as a compact table PDF.
+
+### Quality analysis
+
+Add **quality analysis** after any item name to get a detailed report showing how material quality affects each stat at Q300, Q500, and Q1000:
+
+```
+S-38 Pistol quality analysis
+```
+
+Returns a PDF with per-stat impact breakdowns and green/red colouring showing positive and negative effects.
+
+> **Tip:** The search handles typos and partial matches gracefully. You do not need to type the exact item name.
+
+---
+
+## Slash Commands
+
+Slash commands work in any channel and always respond **ephemerally** — only you see the result.
+
+### `/blueprint-search`
+
+Autocomplete search across all item names. Start typing and pick from the dropdown:
+
+```
+/blueprint-search item: Geist Armor Core
+```
+
+Returns a full blueprint card embed and PDF for the selected item.
+
+---
+
+### `/blueprint-category`
+
+Browse by category using a dropdown. Optionally narrow to a specific item within that category:
+
+```
+/blueprint-category category: Armor
+```
+→ Compact table PDF of all items in that category
+
+```
+/blueprint-category category: Weapons item: S-38
+```
+→ Full blueprint card for that specific item
+
+---
+
+### `/blueprint-material`
+
+Find all blueprints that use a specific material. Autocomplete on material name:
+
+```
+/blueprint-material material: Titanium
+```
+
+Returns a compact table PDF listing every item that requires that material, with quantities.
+
+---
+
+### `/blueprint-show`
+
+Shows all blueprints **you** have crafted, matched by your Discord display name:
+
+```
+/blueprint-show
+```
+
+Returns a compact table PDF of your personal contributions to the database.
+
+---
+
+### `/blueprint-crafters`
+
+See who has crafted a specific item:
+
+```
+/blueprint-crafters category: Armor item: Geist Armor Core
+```
+
+Returns the full blueprint card plus a list of all Discord members who have uploaded that item.
+
+---
+
+### `/blueprint-missions`
+
+Find all missions that reward a specific blueprint item:
+
+```
+/blueprint-missions item: Geist Armor Core
+```
+
+---
+
+### `/blueprint-stats`
+
+Live summary of the entire database — total blueprints, categories, materials, and crafters:
+
+```
+/blueprint-stats
+```
+
+---
+
+### `/blueprint-calc`
+
+Enter your material quality levels (0–1000) and see enhanced stats compared to base stats:
+
+```
+/blueprint-calc item: Zenith Laser Sniper Rifle
+```
+
+After selecting the item, a form appears where you enter a quality value for each material. Leave a field blank to use Q1000 (maximum quality).
+
+---
+
+### `/blueprint-reverse-calc`
+
+Work backwards from a target stat — enter the stat delta you want and the bot calculates the minimum material quality needed to achieve it:
+
+```
+/blueprint-reverse-calc item: P4-AR Rifle
+```
+
+Also asks how many items you want to craft and scales the material amounts accordingly.
+
+---
+
+## Reading the Results
+
+### Blueprint card embed
+
+| Field | Description |
+|---|---|
+| Item name | Full in-game name and category |
+| Fabrication time | Time to craft one unit |
+| Parts | Each part with its material, quantity, and SCU |
+| Crafters | Discord members who have uploaded this blueprint |
+| Base statistics | Weapon or armor stats at base quality |
+
+### Compact table PDF
+
+Used for multi-item results (category, material, show). Columns: **Item · Part · Material · Qty · Fab Time**. Sorted alphabetically by item name.
+
+---
+
+*SC Blueprint Bot is not affiliated with or endorsed by Cloud Imperium Games. Star Citizen is a trademark of Cloud Imperium Games.*

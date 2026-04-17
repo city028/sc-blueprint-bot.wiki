@@ -12,6 +12,8 @@ Welcome to the SC Blueprint Bot documentation. Use the links below to find guide
 
 ## Features
 
+- [[Uploading Blueprints]] — Post a Fabrication Kiosk screenshot and let the bot extract and store the blueprint data automatically
+- [[Querying Blueprints]] — Search by item name, category, or material using the query channel or slash commands
 - [[Shopping Lists]] — Build private crafting shopping lists, track quantities, and see aggregated material totals
 
 ---
