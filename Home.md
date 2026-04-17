@@ -6,7 +6,7 @@ Welcome to the SC Blueprint Bot documentation. Use the links below to find guide
 
 ## Getting Started
 
-- [Server Setup Guide](https://github.com/city028/sc-blueprint-bot/blob/main/SERVER_SETUP_GUIDE.md) — Invite the bot, configure channels, verify your setup
+- [[Server Setup]] — Invite the bot, configure channels, verify your setup
 
 ---
 
