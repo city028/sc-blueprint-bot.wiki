@@ -15,6 +15,20 @@ Welcome to the SC Blueprint Bot documentation. Use the links below to find guide
 - [[Uploading Blueprints]] — Post a Fabrication Kiosk screenshot and let the bot extract and store the blueprint data automatically
 - [[Querying Blueprints]] — Search by item name, category, or material using the query channel or slash commands
 - [[Shopping Lists]] — Build private crafting shopping lists, track quantities, and see aggregated material totals
+- [[Quality Calculator]] — Calculate enhanced stats from material quality levels, or work backwards from a target stat
+
+---
+
+## Help
+
+- [[FAQ]] — Common questions about setup, uploading, searching, and shopping lists
+
+---
+
+## Legal
+
+- [Terms of Service](https://city028.github.io/sc-blueprint-bot/tos.html)
+- [Privacy Policy](https://city028.github.io/sc-blueprint-bot/privacy.html)
 
 ---
 
