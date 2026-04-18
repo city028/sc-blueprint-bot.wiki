@@ -8,11 +8,13 @@ This guide walks a Discord server admin through inviting the SC Blueprint Bot, g
 
 Before you start, decide which channels you want the bot to use. You can use existing channels or create new ones — the bot will work with any text channels you choose. You will need three:
 
-| Channel | Purpose |
-|---|---|
-| **Upload channel** | Where members post Fabrication Kiosk screenshots for the bot to process |
-| **Query channel** | Where members type blueprint search queries |
-| **Database channel** | Where the bot posts upload confirmations and results (bot output only — you may want to restrict member posting here) |
+| Channel | Purpose | Required bot permissions |
+|---|---|---|
+| **Upload channel** | Where members post Fabrication Kiosk screenshots for the bot to process | View Channel, Read Message History, Manage Messages *(to auto-delete the screenshot after processing)* |
+| **Query channel** | Where members type blueprint search queries | View Channel, Send Messages, Embed Links, Attach Files, Read Message History |
+| **Database channel** | Where the bot posts upload confirmations and results (bot output only — you may want to restrict member posting here) | View Channel, Send Messages, Embed Links, Attach Files |
+
+> ⚠️ **Locked-down servers:** If your server uses restrictive default permissions or channel-level overrides, you must explicitly grant the above permissions to the bot's role on each channel. The most common symptom of a missing permission is the bot silently ignoring uploads or queries — check the bot's channel permissions first before troubleshooting elsewhere.
 
 ---
 
