@@ -25,6 +25,18 @@ Welcome to the SC Blueprint Bot documentation. Use the links below to find guide
 
 ---
 
+## Message Of The Day (MOTD)
+
+Use the /blueprint-motd command to show the message of the day, this message can container information on new features being introduced in the bot or perhaps a pending maintenance window where the bot will be down for a while
+
+---
+
+## Join our Discord server
+
+If you want to stay up to date of the development of the BOT and maybe have some suggestions for new features please join our discord server at: https://discord.gg/WHDaDt6pHf
+
+---
+
 ## Legal
 
 - [Terms of Service](https://city028.github.io/sc-blueprint-bot/tos.html)
