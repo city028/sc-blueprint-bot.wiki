@@ -1,6 +1,9 @@
 # Querying Blueprints
 
-There are two ways to search the blueprint database — the **query channel** for free-text searches, and **slash commands** for structured browsing. Both return Discord embeds and PDF attachments.
+The blueprint database is pre-populated with all blueprints available in the game and can be enriched by org/guild members uploading their acquired blueprints to indicated that they have the blueprint (their Discord name is tagged to the blueprint) and is thus registered to the guild so that members of the guild can find who owns what blueprint.
+
+
+There are two ways to search the blueprint database — the **query channel** for free-text searches, and **slash commands** for structured browsing. Both return Discord embeds and PDF attachments (also listing the names of the org members who own a particular blueprint).
 
 ---
 
@@ -65,6 +68,11 @@ Returns a PDF with per-stat impact breakdowns and green/red colouring showing po
 
 Slash commands work in any channel and always respond **ephemerally** — only you see the result.
 
+
+### `/blueprint-guild`
+
+This command generates a PDF file (as this output can be a very long list and is larger then supported by Discord) listing all the Blueprints uploaded (via the upload channel in Discord) by org/guild members. This allows the answer to the question: "who can craft me a particular item I want?"
+
 ### `/blueprint-search`
 
 Autocomplete search across all item names. Start typing and pick from the dropdown:
@@ -74,6 +82,8 @@ Autocomplete search across all item names. Start typing and pick from the dropdo
 ```
 
 Returns a full blueprint card embed and PDF for the selected item.
+
+Please note that the list of items is much longer than Discord can show so start typing the first letters of the item to refine the search
 
 ---
 

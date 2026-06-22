@@ -2,6 +2,10 @@
 
 Welcome to the SC Blueprint Bot documentation. Use the links below to find guides for each feature.
 
+## Introduction
+
+This bot was created with Star Citizen organisations in mind. The core of the bot consists of the upload channel (which needs to be configured, see server setup) which allows org members to upload screenshots of the blueprints they have acquired and for org members to find a crafter in the org of the blueprint they are looking for by using e.g. the slash command /bleuprint-guild which shows a list of all the blueprints uploaded via the upload channel and the org member (Discord Name) who can craft the item for them. The output PDF when using /blueprint-search or /blueprint-category also shows a table with the crafters within the org for the item found.
+
 ---
 
 ## Getting Started
