@@ -34,11 +34,11 @@ On a **successful upload** the bot will:
 3. Post a confirmation embed in the database channel showing:
    - Item name and category
    - Full parts list with materials and quantities
-   - Your Discord display name recorded as a crafter
+   - You, recorded as a crafter for the item
    - Any unverified material warnings
 4. Auto-delete your original screenshot from the upload channel
 
-> Your display name is saved as a crafter for that item. If someone else uploads the same item later, both names are recorded — no data is lost.
+> You are linked to the item by your Discord account, not just your display name — so the crafter list stays correct even if you rename yourself later. If someone else uploads the same item later, both crafters are recorded — no data is lost.
 
 ---
 
@@ -46,7 +46,7 @@ On a **successful upload** the bot will:
 
 If you upload a screenshot for an item already in the database, the bot performs a **smart merge**:
 
-- Your Discord display name is added to the crafters list (no duplicates)
+- You are added to the crafters list, linked to your Discord account (no duplicates)
 - Base statistics are updated if the new screenshot includes them
 - The existing parts and material data is preserved
 

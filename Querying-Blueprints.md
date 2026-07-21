@@ -117,13 +117,25 @@ Returns a compact table PDF listing every item that requires that material, with
 
 ### `/blueprint-show`
 
-Shows all blueprints **you** have crafted, matched by your Discord display name:
+Shows all blueprints **you** have gathered, linked to your Discord account:
 
 ```
 /blueprint-show
 ```
 
 Returns a compact table PDF of your personal contributions to the database.
+
+---
+
+### `/blueprint-export`
+
+Export every blueprint linked to your Discord account as a JSON file:
+
+```
+/blueprint-export
+```
+
+Useful for bootstrapping or re-syncing the [[Automatic detection of awarded blueprints]] desktop app.
 
 ---
 
@@ -141,11 +153,16 @@ Returns the full blueprint card plus a list of all Discord members who have uplo
 
 ### `/blueprint-missions`
 
-Find all missions that reward a specific blueprint item:
+Six subcommands for exploring mission reward data:
 
-```
-/blueprint-missions item: Geist Armor Core
-```
+| Subcommand | What it does |
+|---|---|
+| `/blueprint-missions items` | Every item earnable as a mission reward, grouped by item |
+| `/blueprint-missions missions` | Every mission, grouped by the item it rewards |
+| `/blueprint-missions pool pool:` | Items available in a specific mission reward pool (autocomplete) |
+| `/blueprint-missions faction faction:` | Items rewarded by a specific faction's missions (autocomplete) |
+| `/blueprint-missions location system: [planet:]` | Items rewarded in a star system, optionally narrowed to a planet |
+| `/blueprint-missions guild guild:` | Items rewarded by a specific trade guild's missions (autocomplete) |
 
 ---
 

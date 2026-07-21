@@ -38,13 +38,19 @@ The bot cross-checks extracted material names against a commodity database. An u
 
 **I uploaded an item that is already in the database. Did I overwrite anything?**
 
-No. Re-uploading an existing item performs a smart merge — your display name is added to the crafters list, base statistics are updated if your screenshot includes them, and all existing data is preserved. It is always safe to re-upload.
+No. Re-uploading an existing item performs a smart merge — you are added to the crafters list, base statistics are updated if your screenshot includes them, and all existing data is preserved. It is always safe to re-upload.
 
 ---
 
 **The bot deleted my screenshot. Is that intentional?**
 
 Yes. After a successful upload the bot auto-deletes the original screenshot to keep the upload channel clean. The blueprint data has already been saved — the screenshot itself is no longer needed.
+
+---
+
+**Do I have to upload a screenshot every time I get a blueprint?**
+
+No. You can install the SC Log Monitor companion app on Windows, which watches your game log and detects blueprint awards automatically — no screenshots needed. It can optionally sync straight into this bot too. See [[Automatic detection of awarded blueprints]] for setup instructions.
 
 ---
 
@@ -92,7 +98,7 @@ Not currently. Reasonable limits may be introduced in a future update.
 
 **What data does the bot store about me?**
 
-The bot stores your Discord display name as a crafter when you upload a blueprint, and your Discord user ID to associate shopping lists with your account. No other personal data is collected.
+The bot stores your Discord user ID to link you as a crafter when you upload a blueprint and to associate shopping lists with your account. Your display name is not stored permanently — it is looked up live from Discord when needed, so it stays correct even if you rename yourself. No other personal data is collected.
 
 For full details see the [Privacy Policy](https://city028.github.io/sc-blueprint-bot/privacy.html).
 
@@ -100,7 +106,7 @@ For full details see the [Privacy Policy](https://city028.github.io/sc-blueprint
 
 **Can I request deletion of my data?**
 
-Yes. Contact the server admin or bot owner and request removal of your display name from the crafters list and deletion of your shopping lists.
+Yes. Contact the server admin or bot owner and request removal of your account link from the crafters list and deletion of your shopping lists.
 
 ---
 

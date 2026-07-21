@@ -20,6 +20,7 @@ This bot was created with Star Citizen organisations in mind. The core of the bo
 - [[Querying Blueprints]] — Search by item name, category, or material using the query channel or slash commands
 - [[Shopping Lists]] — Build private crafting shopping lists, track quantities, and see aggregated material totals
 - [[Quality Calculator]] — Calculate enhanced stats from material quality levels, or work backwards from a target stat
+- [[Automatic detection of awarded blueprints]] - Install a companion app on your gaming PC (windows) and it will automatically detect blueprint drops and upload them to the BOT
 
 ---
 
