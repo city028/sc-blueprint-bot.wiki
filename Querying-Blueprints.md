@@ -22,7 +22,7 @@ S-38 Pistol
 Geist Armor
 ```
 
-A single match returns a full blueprint card embed with the complete parts list, fabrication time, base statistics, and a PDF attachment. Multiple matches return a compact table listing all results.
+A single match returns a full blueprint card embed with the complete parts list, fabrication time, base statistics, and a PDF attachment. Two or three matches return a card for each item and a PDF with the full details of all of them. Four or more matches show the top three and attach a compact table PDF listing all results.
 
 ### Search by category
 
